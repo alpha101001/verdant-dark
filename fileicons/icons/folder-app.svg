@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="app-folder">
+  <path d="M1.5 3.3C1.5 2.58 2.08 2 2.8 2h3.1l1.15 1.15h6.15c.72 0 1.3.58 1.3 1.3v6.75c0 .99-.81 1.8-1.8 1.8H2.8c-.72 0-1.3-.58-1.3-1.3V3.3Z" fill="#2ab96f"/>
+  <path d="M1.5 5.15h13v6.05c0 .99-.81 1.8-1.8 1.8H2.8c-.72 0-1.3-.58-1.3-1.3V5.15Z" fill="#34c77a"/>
+  <path d="M1.5 5.15h13" stroke="#7be5a7" stroke-width=".8" opacity=".65"/>
+  <circle cx="11.7" cy="10.8" r="2.3" fill="#145332"/>
+  <g fill="#d6ffe8" stroke="#d6ffe8" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="10.65" y="9.75" width="2.1" height="1.45" rx=".4"/>
+    <rect x="10.65" y="7.8" width="2.1" height="1.45" rx=".4"/>
+    <rect x="8.95" y="7.8" width="1.15" height="3.4" rx=".35"/>
+  
+  </g>
+</svg>
