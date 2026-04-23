@@ -1,0 +1,9 @@
+.vscode/**
+.github/**
+.git/**
+.gitignore
+README-src/**
+*.psd
+*.sketch
+**/.DS_Store
+**/Thumbs.db
